@@ -29,7 +29,7 @@ const schema = z.object({
 
 type FormData = z.infer<typeof schema>
 
-const WHATSAPP_NUMBER = '917823077816'
+const WHATSAPP_NUMBER = '917774077816'
 
 function formatWhatsAppMessage(data: FormData): string {
   return encodeURIComponent(
